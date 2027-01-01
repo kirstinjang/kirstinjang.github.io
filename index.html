@@ -3,125 +3,82 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Eunseo Jang</title>
-  <meta name="description" content="Eunseo Jang, MA student in Economics at Seoul National University.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --ink: #1f2328;
-      --muted: #6b7280;
-      --faint: #a8adb5;
-      --rule: #dfe2e6;
-      --link: #1f4e79;
-      --paper: #ffffff;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
-      font-size: 18px;
-      line-height: 1.65;
-    }
-
-    .page {
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 40px 24px 64px;
-    }
-
-    a { color: var(--link); text-decoration: none; }
-    a:hover, a:focus-visible { text-decoration: underline; }
-
-    header {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 24px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .site-name {
-      color: var(--ink);
-      font-size: 22px;
-      font-weight: 600;
-    }
-    .site-name:hover { text-decoration: none; }
-
-    nav {
-      display: flex;
-      gap: 24px;
-      font-size: 17px;
-    }
-    nav a { color: var(--ink); }
-    nav a[aria-current="page"] { font-weight: 600; }
-
-    main {
-      display: grid;
-      grid-template-columns: 220px 1fr;
-      gap: 40px;
-      margin-top: 44px;
-      align-items: start;
-    }
-
-    .portrait {
-      display: block;
-      width: 220px;
-      height: 275px;
-      object-fit: cover;
-      border-radius: 2px;
-    }
-
-    .intro p { margin: 0 0 16px; }
-    .intro .affiliation { margin-top: 32px; color: var(--muted); }
-
-    .contact {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 22px;
-      margin-top: 24px;
-      padding-top: 16px;
-      border-top: 1px solid var(--rule);
-      font-size: 17px;
-    }
-
-    @media (max-width: 620px) {
-      .page { padding: 28px 16px 48px; }
-      header { flex-direction: column; gap: 6px; }
-      main { grid-template-columns: 1fr; gap: 24px; margin-top: 28px; }
-    }
-  </style>
+  <title>Eunseo Jang | Economics, Seoul National University</title>
+  <meta name="description" content="Eunseo Jang is an M.A. student in Economics at Seoul National University working on empirical industrial organization and applied microeconomics.">
+  <link rel="canonical" href="https://kirstinjang.github.io/">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page">
-    <header>
-      <a class="site-name" href="index.html">Eunseo Jang</a>
-      <nav aria-label="Main">
-        <a href="index.html" aria-current="page">Home</a>
-        <!-- To add a Research page later: <a href="research.html">Research</a> -->
-        <a href="cv.pdf" target="_blank" rel="noopener">CV</a>
-      </nav>
-    </header>
 
-    <main>
-      <img class="portrait" src="photo.jpg" alt="Portrait of Eunseo Jang">
-
-      <section class="intro">
-        <p>Hi, I am a first-year MA student in Economics at Seoul National University. My research interests are industrial organization, behavioral finance, and corporate finance.</p>
-        <p class="affiliation">Department of Economics<br>Seoul National University</p>
-
-        <div class="contact">
-          <a href="mailto:kirstinjang@snu.ac.kr">kirstinjang@snu.ac.kr</a>
-          <a href="https://www.linkedin.com/in/eunseo-jang-104975338/" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </section>
-    </main>
+<header class="bar">
+  <div class="wrap">
+    <a class="bar-name" href="#top">Eunseo Jang</a>
+    <nav aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+      <a href="cv.pdf">CV</a>
+    </nav>
   </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- 소개 -->
+  <section class="intro">
+    <img src="photo.jpg" alt="Portrait of Eunseo Jang" width="425" height="567">
+    <div>
+      <h1>Eunseo Jang <span lang="ko">장은서</span></h1>
+      <p>I am an M.A. student in Economics at Seoul National University. My research interests are empirical industrial organization, applied microeconomics, corporate strategy, and law and economics.</p>
+      <p class="links">
+        <a href="cv.pdf">CV</a>
+        <a href="mailto:kirstinjang@snu.ac.kr">Email</a>
+        <a href="https://www.linkedin.com/in/eunseo-jang-104975338/">LinkedIn</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- 연구 -->
+  <section id="research">
+    <h2>Research</h2>
+
+    <h3>Work in progress</h3>
+    <article>
+      <h4>Halfway There: How Merging Firms Forecast Antitrust Delays</h4>
+      <p class="desc">Studies whether merging firms use public information when they forecast how long antitrust review will take.</p>
+    </article>
+    <article>
+      <h4>Merger Rumors and Prediction Markets</h4>
+    </article>
+
+    <h3>Research assistance</h3>
+    <ul class="rows">
+      <li><span><a href="https://sites.google.com/view/geunyongpark">Geunyong Park</a> (Sungkyunkwan University) and <a href="https://narae-park.github.io">Narae Park</a> (George Mason University Korea)</span><span class="when">Sep 2026 – Present</span></li>
+      <li><span><a href="https://sites.google.com/site/davidschoenherr/">David Schoenherr</a> (Seoul National University)</span><span class="when">Aug 2026 – Present</span></li>
+    </ul>
+  </section>
+
+  <!-- 강의 -->
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <h3>Teaching assistant, Seoul National University</h3>
+    <ul class="rows">
+      <li><span>Industrial Organization, Sang-Seung Yi (head TA)</span><span class="when">2027, scheduled</span></li>
+      <li><span>Economics and Business Strategy, Dmitry Shapiro</span><span class="when">Fall 2026</span></li>
+      <li><span>Corporate Finance, <a href="https://sites.google.com/site/jaewchoi1203">Jaewon Choi</a></span><span class="when">Summer 2026</span></li>
+    </ul>
+  </section>
+
+  <!-- 연락처 -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:kirstinjang@snu.ac.kr">kirstinjang@snu.ac.kr</a></p>
+    <p>Department of Economics, Seoul National University<br>1 Gwanak-ro, Gwanak-gu, Seoul 08826, Republic of Korea</p>
+  </section>
+
+</main>
+
+<footer class="wrap">Last updated December 2026</footer>
+
 </body>
 </html>

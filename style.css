@@ -1,0 +1,73 @@
+/* 색과 글꼴은 여기서만 바꾸면 전체에 적용됩니다. */
+@font-face {
+  font-family: "Libre Franklin";
+  src: url("libre-franklin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --text: #1d2126;
+  --muted: #626a73;
+  --line: #dfe3e7;
+  --link: #1c5a86;
+  --page: #ffffff;
+  --font: "Libre Franklin", "Helvetica Neue", Arial, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 400 1rem/1.65 var(--font);
+}
+
+.wrap { max-width: 50rem; margin: 0 auto; padding: 0 1.5rem; }
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+
+/* 상단 메뉴 */
+.bar { position: sticky; top: 0; z-index: 1; background: var(--page); border-bottom: 1px solid var(--line); }
+.bar .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 1.5rem; padding-top: 0.8rem; padding-bottom: 0.8rem; }
+.bar a { color: var(--text); }
+.bar-name { font-weight: 650; }
+.bar nav { display: flex; gap: 1.5rem; font-size: 0.94rem; }
+
+/* 소개 */
+.intro { display: grid; grid-template-columns: 12.5rem 1fr; gap: 2.5rem; align-items: start; padding: 3.5rem 0 3rem; }
+.intro img { display: block; width: 100%; height: auto; }
+h1 { margin: 0 0 0.9rem; font-size: 1.85rem; font-weight: 650; line-height: 1.2; letter-spacing: -0.015em; }
+h1 span { margin-left: 0.3rem; color: var(--muted); font-size: 1.1rem; font-weight: 400; letter-spacing: 0; white-space: nowrap; }
+.intro p { margin: 0 0 0.9rem; }
+.links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+
+/* 본문 */
+main > section:not(.intro) { padding: 2.2rem 0 2.6rem; border-top: 1px solid var(--line); }
+h2 { margin: 0 0 1.2rem; font-size: 1.4rem; font-weight: 650; line-height: 1.3; letter-spacing: -0.01em; }
+h3 { margin: 2rem 0 0.6rem; color: var(--muted); font-size: 0.94rem; font-weight: 500; }
+h2 + h3 { margin-top: 0; }
+h4 { margin: 0; font-size: 1.06rem; font-weight: 600; line-height: 1.4; }
+article + article { margin-top: 1.4rem; }
+.desc { margin: 0.25rem 0 0; }
+
+.rows { margin: 0; padding: 0; list-style: none; }
+.rows li { display: flex; justify-content: space-between; gap: 1.5rem; padding: 0.25rem 0; }
+.when { flex: none; color: var(--muted); font-size: 0.94rem; font-variant-numeric: tabular-nums; }
+
+#contact p { margin: 0 0 0.7rem; }
+footer { padding-top: 1.2rem; padding-bottom: 3rem; color: var(--muted); font-size: 0.88rem; }
+
+/* 휴대폰 */
+@media (max-width: 38rem) {
+  .wrap { padding-left: 1.15rem; padding-right: 1.15rem; }
+  .bar nav { gap: 1.2rem; }
+  .intro { grid-template-columns: 1fr; gap: 1.4rem; padding: 2rem 0; }
+  .intro img { width: 9rem; }
+  .rows li { flex-direction: column; gap: 0; padding: 0.4rem 0; }
+}
